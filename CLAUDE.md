@@ -19,6 +19,8 @@ is local validation; Phase 1 pushes to a GCP VM.
 - GitHub poller — Python service, GitHub API, OTel metric emission (Phase 3)
 - Claude Code CLI — weekly report generation via `claude -p`
 
+Current phase status and deferred work: `docs/status-and-backlog.md`. Claude's notes from past sessions: `memory/` (index in `memory/MEMORY.md`).
+
 ## Dev commands
 
 ```bash
